@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Система учёта ремонта техники</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-box">
+      <div class="auth-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 16 16">
+            <path d="M.102 2.223A3.004 3.004 0 0 0 3.78 5.897l6.341 6.252A3.003 3.003 0 0 0 13 16a3 3 0 1 0-.851-5.878L5.897 3.781A3.004 3.004 0 0 0 2.223.1l2.141 2.142L4 4l-1.757.364L.102 2.223zm13.37 9.019.528.026.287.445.445.287.026.529L15 13l-.242.471-.026.529-.445.287-.287.445-.529.026L13 15l-.471-.242-.529-.026-.287-.445-.445-.287-.026-.529L11 13l.242-.471.026-.529.445-.287.287-.445.529-.026L13 11l.471.242z"/>
+          </svg>
+        </div>
+        <h1>Регистрация в системе</h1>
+        <p>Создайте новый аккаунт сотрудника</p>
+      </div>
+
+      <div id="errorAlert" class="alert alert-error"></div>
+      <div id="successAlert" class="alert alert-success"></div>
+
+      <form id="registerForm" onsubmit="register(event)">
+        <div class="form-group">
+          <label for="fullName">ФИО полностью</label>
+          <input type="text" id="fullName" class="form-control" placeholder="Например: Смирнов Иван Иванович" required>
+        </div>
+
+        <div class="form-group">
+          <label for="username">Логин</label>
+          <input type="text" id="username" class="form-control" placeholder="Придумайте логин" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" class="form-control" placeholder="Придумайте пароль" required>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%; justify-content: center;">
+          Зарегистрироваться
+        </button>
+      </form>
+
+      <div class="text-center" style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--gray-200);">
+        <p style="font-size: 0.85rem; color: var(--gray-600);">
+          Уже есть аккаунт? <a href="/login.html" style="color: var(--primary-color); font-weight: 600;">Войти</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>
